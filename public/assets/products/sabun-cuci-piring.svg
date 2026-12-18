@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="limeGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="145" cy="252" rx="70" ry="10" fill="#e2e8f0" opacity="0.75"/>
+  <ellipse cx="268" cy="252" rx="68" ry="10" fill="#e2e8f0" opacity="0.75"/>
+
+  <!-- Green Squeeze Bottle -->
+  <g filter="url(#shadow)">
+    <path d="M132 46 L152 46 L154 64 L130 64 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.5"/>
+    <path d="M126 64 L158 64 C178 78 186 108 184 150 L178 242 C178 248 170 252 142 252 C114 252 106 248 106 242 L100 150 C98 108 106 78 126 64 Z" fill="url(#limeGreen)"/>
+    <rect x="110" y="122" width="64" height="74" rx="10" fill="#ffffff" opacity="0.96"/>
+    <text x="142" y="144" font-family="system-ui, sans-serif" font-size="11" font-weight="900" fill="#15803d" text-anchor="middle">SABUN</text>
+    <text x="142" y="158" font-family="system-ui, sans-serif" font-size="11" font-weight="900" fill="#166534" text-anchor="middle">CUCI PIRING</text>
+    <circle cx="142" cy="178" r="11" fill="#84cc16" stroke="#4d7c0f" stroke-width="1.5"/>
+    <text x="142" y="182" font-family="system-ui, sans-serif" font-size="7" font-weight="800" fill="#ffffff" text-anchor="middle">NIPIS</text>
+  </g>
+
+  <!-- Green Refill Pouch -->
+  <g filter="url(#shadow)">
+    <path d="M214 96 L310 96 C318 96 322 102 324 114 L332 238 C332 246 324 252 310 252 L214 252 C200 252 192 246 192 238 L200 114 C202 102 206 96 214 96 Z" fill="url(#limeGreen)" stroke="#166534" stroke-width="1.5"/>
+    <polygon points="296,96 318,96 320,114 304,114" fill="#fde047"/>
+    <rect x="210" y="132" width="104" height="84" rx="10" fill="#ffffff" opacity="0.95"/>
+    <text x="262" y="158" font-family="system-ui, sans-serif" font-size="12" font-weight="900" fill="#15803d" text-anchor="middle">EKSTRAK</text>
+    <text x="262" y="174" font-family="system-ui, sans-serif" font-size="12" font-weight="900" fill="#15803d" text-anchor="middle">JERUK NIPIS</text>
+    <rect x="228" y="186" width="68" height="20" rx="5" fill="#16a34a"/>
+    <text x="262" y="199" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">REFILL 650 ml</text>
+  </g>
+</svg>

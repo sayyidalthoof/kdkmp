@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="flourBag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="blueBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="174" cy="252" rx="92" ry="12" fill="#e2e8f0" opacity="0.75"/>
+  <ellipse cx="292" cy="252" rx="52" ry="9" fill="#e2e8f0" opacity="0.75"/>
+
+  <!-- 1kg Wheat Flour Pack -->
+  <g filter="url(#shadow)">
+    <path d="M110 48 C110 42 118 38 128 38 L216 38 C226 38 234 42 234 48 L242 236 C242 246 232 250 220 250 L124 250 C112 250 102 246 102 236 Z" fill="url(#flourBag)" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M108 44 L236 44 L238 92 L106 92 Z" fill="url(#blueBand)"/>
+    <text x="172" y="75" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle">TEPUNG TERIGU</text>
+    <!-- Red ribbon -->
+    <rect x="106" y="92" width="132" height="14" fill="#dc2626"/>
+    <text x="172" y="102" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#ffffff" text-anchor="middle">SERBAGUNA · PROTEIN SEDANG</text>
+    <!-- Wheat stalks circle -->
+    <circle cx="172" cy="152" r="38" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M172 178 L172 126 M172 162 L158 148 M172 150 L158 136 M172 162 L186 148 M172 150 L186 136" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="158" cy="144" r="3.5" fill="#f59e0b"/>
+    <circle cx="158" cy="132" r="3.5" fill="#f59e0b"/>
+    <circle cx="186" cy="144" r="3.5" fill="#f59e0b"/>
+    <circle cx="186" cy="132" r="3.5" fill="#f59e0b"/>
+    <circle cx="172" cy="123" r="4" fill="#f59e0b"/>
+    <rect x="134" y="202" width="76" height="28" rx="6" fill="#1e3a8a"/>
+    <text x="172" y="220" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">BERAT 1 KG</text>
+  </g>
+
+  <!-- Bowl of fine white flour -->
+  <g filter="url(#shadow)">
+    <path d="M242 214 Q292 214 342 214 C338 242 320 250 292 250 C264 250 246 242 242 214 Z" fill="#b91c1c"/>
+    <path d="M248 214 Q292 176 336 214 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <path d="M265 206 Q292 192 318 206" fill="none" stroke="#f1f5f9" stroke-width="2"/>
+  </g>
+</svg>

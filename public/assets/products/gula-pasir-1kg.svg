@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="bagGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="bagGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+    <linearGradient id="bagRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="178" cy="252" rx="95" ry="12" fill="#e2e8f0" opacity="0.7"/>
+  <ellipse cx="292" cy="252" rx="54" ry="9" fill="#e2e8f0" opacity="0.7"/>
+
+  <!-- Main 1kg Green/Gold Sugar Pack -->
+  <g filter="url(#shadow)">
+    <path d="M112 52 C112 44 120 40 130 40 L214 40 C224 40 232 44 232 52 L240 236 C240 245 232 250 220 250 L124 250 C112 250 104 245 104 236 Z" fill="url(#bagGold)" stroke="#d97706" stroke-width="1.5"/>
+    <path d="M112 48 L232 48 L234 94 L110 94 Z" fill="url(#bagGreen)"/>
+    <rect x="116" y="42" width="112" height="7" rx="2" fill="#14532d" opacity="0.45"/>
+    <!-- Label emblem -->
+    <rect x="122" y="102" width="100" height="82" rx="10" fill="#ffffff" opacity="0.95"/>
+    <text x="172" y="76" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">GULA TEBU</text>
+    <text x="172" y="128" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#14532d" text-anchor="middle">GULA PASIR</text>
+    <text x="172" y="146" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">KRISTAL PUTIH ALAMI</text>
+    <!-- Sugarcane leaf motif -->
+    <path d="M148 168 Q172 152 196 168 Q172 178 148 168 Z" fill="#16a34a" opacity="0.85"/>
+    <!-- Bottom weight badge -->
+    <rect x="136" y="198" width="72" height="28" rx="6" fill="url(#bagRed)"/>
+    <text x="172" y="217" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">1 KG</text>
+  </g>
+
+  <!-- Clear bowl with white sugar crystals -->
+  <g filter="url(#shadow)">
+    <path d="M244 212 Q292 212 340 212 C336 242 320 250 292 250 C264 250 248 242 244 212 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M250 212 Q292 178 334 212 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="275" cy="204" r="1.5" fill="#cbd5e1"/>
+    <circle cx="290" cy="196" r="1.5" fill="#cbd5e1"/>
+    <circle cx="305" cy="202" r="1.5" fill="#cbd5e1"/>
+    <circle cx="283" cy="208" r="1.3" fill="#94a3b8"/>
+    <circle cx="298" cy="207" r="1.3" fill="#94a3b8"/>
+    <!-- Wooden scoop -->
+    <path d="M300 198 L336 178 L341 185 L304 204 Z" fill="#b45309"/>
+  </g>
+</svg>

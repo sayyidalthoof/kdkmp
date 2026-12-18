@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="cartonBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="tinGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="148" cy="252" rx="75" ry="10" fill="#e2e8f0" opacity="0.75"/>
+  <ellipse cx="268" cy="252" rx="75" ry="10" fill="#e2e8f0" opacity="0.75"/>
+
+  <!-- 1L UHT Milk Carton -->
+  <g filter="url(#shadow)">
+    <polygon points="104,72 152,44 200,72 104,72" fill="#2563eb"/>
+    <rect x="104" y="72" width="96" height="176" rx="4" fill="url(#cartonBlue)" stroke="#93c5fd" stroke-width="1.5"/>
+    <rect x="104" y="72" width="96" height="44" fill="#1d4ed8"/>
+    <circle cx="164" cy="54" r="7" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+    <text x="152" y="99" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle">SUSU UHT</text>
+    <!-- Milk splash & glass illustration -->
+    <circle cx="152" cy="162" r="32" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+    <path d="M138 144 L166 144 L162 180 L142 180 Z" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+    <path d="M140 156 L164 156 L162 180 L142 180 Z" fill="#ffffff"/>
+    <rect x="122" y="212" width="60" height="20" rx="4" fill="#1e40af"/>
+    <text x="152" y="226" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">FULL CREAM</text>
+  </g>
+
+  <!-- Condensed Milk Tin -->
+  <g filter="url(#shadow)">
+    <rect x="218" y="132" width="84" height="116" rx="8" fill="url(#tinGrad)" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="218" y="152" width="84" height="72" fill="#dc2626"/>
+    <ellipse cx="260" cy="132" rx="42" ry="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+    <text x="260" y="176" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">SUSU KENTAL</text>
+    <text x="260" y="191" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#fef08a" text-anchor="middle">MANIS</text>
+    <rect x="234" y="200" width="52" height="14" rx="4" fill="#ffffff"/>
+    <text x="260" y="210" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#b91c1c" text-anchor="middle">KALENG 370g</text>
+  </g>
+
+  <!-- Small Kids UHT Carton -->
+  <g filter="url(#shadow)">
+    <rect x="284" y="160" width="54" height="88" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="284" y="160" width="54" height="24" rx="4" fill="#78350f"/>
+    <text x="311" y="176" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#fef08a" text-anchor="middle">COKELAT</text>
+    <text x="311" y="212" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#78350f" text-anchor="middle">UHT</text>
+    <text x="311" y="226" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#92400e" text-anchor="middle">200 ml</text>
+  </g>
+</svg>

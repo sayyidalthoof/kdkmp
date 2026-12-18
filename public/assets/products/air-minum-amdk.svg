@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="waterBottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="145" cy="252" rx="75" ry="10" fill="#e2e8f0" opacity="0.75"/>
+  <ellipse cx="280" cy="252" rx="68" ry="9" fill="#e2e8f0" opacity="0.75"/>
+
+  <!-- 1500ml Mineral Water Bottle -->
+  <g filter="url(#shadow)">
+    <rect x="108" y="42" width="24" height="14" rx="3" fill="#0284c7"/>
+    <path d="M108 56 L132 56 L146 86 L146 242 C146 248 140 252 134 252 L106 252 C100 252 94 248 94 242 L94 86 Z" fill="url(#waterBottle)" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="94" y="122" width="52" height="58" fill="#0284c7"/>
+    <text x="120" y="147" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">AIR</text>
+    <text x="120" y="161" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="#e0f2fe" text-anchor="middle">MINERAL</text>
+    <text x="120" y="173" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#bae6fd" text-anchor="middle">1500 ml</text>
+    <line x1="98" y1="196" x2="142" y2="196" stroke="#7dd3fc" stroke-width="1.5"/>
+    <line x1="98" y1="210" x2="142" y2="210" stroke="#7dd3fc" stroke-width="1.5"/>
+    <line x1="98" y1="224" x2="142" y2="224" stroke="#7dd3fc" stroke-width="1.5"/>
+  </g>
+
+  <!-- 600ml Mineral Water Bottle -->
+  <g filter="url(#shadow)">
+    <rect x="176" y="90" width="20" height="12" rx="3" fill="#0369a1"/>
+    <path d="M176 102 L196 102 L208 124 L208 242 C208 248 202 252 196 252 L176 252 C170 252 164 248 164 242 L164 124 Z" fill="url(#waterBottle)" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="164" y="152" width="44" height="44" fill="#0ea5e9"/>
+    <text x="186" y="172" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">BOTOL</text>
+    <text x="186" y="185" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#e0f2fe" text-anchor="middle">600 ml</text>
+  </g>
+
+  <!-- Two 220ml Cup Water (Gelas) -->
+  <g filter="url(#shadow)">
+    <!-- Back cup -->
+    <path d="M234 176 L296 176 L288 246 C288 249 282 251 265 251 C248 251 242 249 242 246 Z" fill="url(#waterBottle)" stroke="#38bdf8" stroke-width="1.5"/>
+    <ellipse cx="265" cy="176" rx="34" ry="8" fill="#0284c7" stroke="#0369a1" stroke-width="1.5"/>
+    <text x="265" y="218" font-family="system-ui, sans-serif" font-size="9.5" font-weight="800" fill="#0369a1" text-anchor="middle">GELAS</text>
+    <!-- Front cup -->
+    <path d="M276 186 L338 186 L330 248 C330 250 324 252 307 252 C290 252 284 250 284 248 Z" fill="url(#waterBottle)" stroke="#0ea5e9" stroke-width="1.5"/>
+    <ellipse cx="307" cy="186" rx="34" ry="8" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="307" y="222" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#0369a1" text-anchor="middle">220 ml</text>
+  </g>
+</svg>

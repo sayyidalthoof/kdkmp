@@ -1,0 +1,6 @@
+{
+  "name": "KDKMP SUDAJAYAGIRANG — Katalog & Stok",
+  "description": "Katalog mobile-first KDKMP SUDAJAYAGIRANG untuk cek stok Gas LPG 3Kg (Rp 16.000), pemesanan WhatsApp, dan sinkronisasi stok Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
